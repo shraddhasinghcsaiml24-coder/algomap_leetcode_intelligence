@@ -16,5 +16,6 @@ Python, pandas, scikit-learn, TF-IDF, Logistic Regression, Streamlit
 (Use Python 3.12)
 
 ## Team
-Shraddha Singh and Chittransh Pratap Singh
+Shraddha Singh
+Chittransh Pratap Singh
 B.Tech CSE (AI & ML), GLA University, Mathura
