@@ -19,6 +19,6 @@ Python, pandas, scikit-learn, TF-IDF, Logistic Regression, Streamlit
 
 ## Team
 - Shraddha Singh
-- Chittransh Pratap Singh
+- Chittransh Pratap Singh ([GitHub](https://github.com/CHITTRANSH-USERNAME))
 
 B.Tech CSE (AI & ML), GLA University, Mathura
